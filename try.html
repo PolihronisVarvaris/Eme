@@ -1,0 +1,1356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artisan Craft | Handcrafted Chairs & Tables</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            /* Color Palette */
+            --color-primary: #8B7355; /* Warm brown */
+            --color-secondary: #A1887F; /* Muted clay */
+            --color-accent: #D7CCC8; /* Light beige */
+            --color-light: #F5F1ED; /* Off-white */
+            --color-dark: #3E2723; /* Dark brown */
+            --color-text: #5D4037; /* Medium brown for text */
+            
+            /* Typography */
+            --font-heading: 'Cormorant Garamond', serif;
+            --font-body: 'Inter', sans-serif;
+            
+            /* Spacing */
+            --section-padding: 5rem 1.5rem;
+            --container-max: 1200px;
+            
+            /* Transitions */
+            --transition-slow: 0.5s ease;
+            --transition-normal: 0.3s ease;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: var(--font-body);
+            color: var(--color-text);
+            background-color: var(--color-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            line-height: 1.3;
+            color: var(--color-dark);
+        }
+        
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        
+        .container {
+            max-width: var(--container-max);
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background-color: var(--color-primary);
+            color: white;
+            border: none;
+            border-radius: 2px;
+            font-family: var(--font-body);
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: var(--transition-normal);
+        }
+        
+        .btn:hover {
+            background-color: var(--color-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .btn-outline {
+            background-color: transparent;
+            border: 1px solid var(--color-primary);
+            color: var(--color-primary);
+        }
+        
+        .btn-outline:hover {
+            background-color: var(--color-primary);
+            color: white;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+            display: inline-block;
+            position: relative;
+            padding-bottom: 1rem;
+        }
+        
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 2px;
+            background-color: var(--color-primary);
+        }
+        
+        /* Header */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background-color: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            padding: 1rem 0;
+            transition: var(--transition-normal);
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: var(--color-dark);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .logo i {
+            color: var(--color-primary);
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        
+        nav a {
+            font-weight: 500;
+            position: relative;
+            padding: 0.5rem 0;
+        }
+        
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background-color: var(--color-primary);
+            transition: var(--transition-normal);
+        }
+        
+        nav a:hover::after {
+            width: 100%;
+        }
+        
+        .mobile-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--color-dark);
+            cursor: pointer;
+        }
+        
+        /* Hero Section */
+        .hero {
+            padding: 8rem 0 5rem;
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            color: white;
+            line-height: 1.2;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 2.5rem;
+            color: var(--color-accent);
+        }
+        
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        
+        /* About Section */
+        .about {
+            padding: var(--section-padding);
+            background-color: white;
+        }
+        
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        
+        .about-image {
+            border-radius: 3px;
+            overflow: hidden;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: var(--transition-slow);
+        }
+        
+        .about-image:hover img {
+            transform: scale(1.05);
+        }
+        
+        .about-text h3 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .about-text p {
+            margin-bottom: 1.5rem;
+        }
+        
+        .quote {
+            font-style: italic;
+            padding: 1.5rem;
+            border-left: 3px solid var(--color-primary);
+            margin: 2rem 0;
+            background-color: var(--color-light);
+            font-family: var(--font-heading);
+            font-size: 1.2rem;
+        }
+        
+        /* Craft Process */
+        .craft-process {
+            padding: var(--section-padding);
+            background-color: var(--color-light);
+        }
+        
+        .process-steps {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 3rem;
+            position: relative;
+        }
+        
+        .process-steps::before {
+            content: '';
+            position: absolute;
+            top: 60px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: var(--color-accent);
+            z-index: 1;
+        }
+        
+        .step {
+            text-align: center;
+            position: relative;
+            z-index: 2;
+            flex: 1;
+            padding: 0 1rem;
+        }
+        
+        .step-icon {
+            width: 120px;
+            height: 120px;
+            background-color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            font-size: 2.5rem;
+            color: var(--color-primary);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            border: 5px solid var(--color-light);
+        }
+        
+        .step h4 {
+            margin-bottom: 0.5rem;
+        }
+        
+        /* Product Categories */
+        .categories {
+            padding: var(--section-padding);
+            background-color: white;
+        }
+        
+        .category-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .category-card {
+            position: relative;
+            border-radius: 3px;
+            overflow: hidden;
+            height: 400px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+        }
+        
+        .category-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-slow);
+        }
+        
+        .category-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+            padding: 2rem;
+            color: white;
+            transform: translateY(20px);
+            opacity: 0;
+            transition: var(--transition-normal);
+        }
+        
+        .category-card:hover .category-overlay {
+            transform: translateY(0);
+            opacity: 1;
+        }
+        
+        .category-card:hover .category-image {
+            transform: scale(1.05);
+        }
+        
+        /* Featured Products */
+        .featured {
+            padding: var(--section-padding);
+            background-color: var(--color-light);
+        }
+        
+        .featured-products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .product-card {
+            background-color: white;
+            border-radius: 3px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+            transition: var(--transition-normal);
+        }
+        
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .product-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+        
+        .product-info {
+            padding: 1.5rem;
+        }
+        
+        .product-name {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .product-meta {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 1rem;
+            color: var(--color-secondary);
+            font-size: 0.9rem;
+        }
+        
+        .product-price {
+            font-weight: 600;
+            color: var(--color-primary);
+            font-size: 1.2rem;
+        }
+        
+        .custom-badge {
+            display: inline-block;
+            background-color: var(--color-accent);
+            color: var(--color-dark);
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin-top: 0.5rem;
+        }
+        
+        /* Gallery */
+        .gallery {
+            padding: var(--section-padding);
+            background-color: white;
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1rem;
+            margin-top: 3rem;
+        }
+        
+        .gallery-item {
+            position: relative;
+            border-radius: 3px;
+            overflow: hidden;
+            height: 250px;
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-slow);
+        }
+        
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0, 0, 0, 0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: var(--transition-normal);
+        }
+        
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+        
+        /* Custom Orders */
+        .custom {
+            padding: var(--section-padding);
+            background-color: var(--color-light);
+        }
+        
+        .custom-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .custom-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        
+        .custom-feature {
+            text-align: center;
+            padding: 1.5rem;
+            background-color: white;
+            border-radius: 3px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .custom-feature i {
+            font-size: 2rem;
+            color: var(--color-primary);
+            margin-bottom: 1rem;
+        }
+        
+        /* Materials & Sustainability */
+        .materials {
+            padding: var(--section-padding);
+            background-color: white;
+        }
+        
+        .materials-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            margin-top: 3rem;
+        }
+        
+        .materials-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .material-item {
+            text-align: center;
+            padding: 1.5rem;
+            background-color: var(--color-light);
+            border-radius: 3px;
+        }
+        
+        .material-item i {
+            font-size: 2rem;
+            color: var(--color-primary);
+            margin-bottom: 1rem;
+        }
+        
+        /* Testimonials */
+        .testimonials {
+            padding: var(--section-padding);
+            background-color: var(--color-light);
+        }
+        
+        .testimonial-slider {
+            max-width: 800px;
+            margin: 3rem auto 0;
+        }
+        
+        .testimonial {
+            background-color: white;
+            padding: 2.5rem;
+            border-radius: 3px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+            text-align: center;
+            margin: 0 1rem;
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+        
+        .client-info {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+        }
+        
+        .client-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        
+        .stars {
+            color: #FFC107;
+            margin: 0.5rem 0;
+        }
+        
+        /* Workshop Location */
+        .workshop {
+            padding: var(--section-padding);
+            background-color: white;
+        }
+        
+        .workshop-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            margin-top: 3rem;
+        }
+        
+        .workshop-info h3 {
+            margin-bottom: 1.5rem;
+        }
+        
+        .workshop-details {
+            margin-bottom: 2rem;
+        }
+        
+        .detail-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+        
+        .detail-item i {
+            color: var(--color-primary);
+            width: 20px;
+        }
+        
+        /* Contact */
+        .contact {
+            padding: var(--section-padding);
+            background-color: var(--color-light);
+        }
+        
+        .contact-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .contact-form {
+            margin-top: 3rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+        
+        .form-group {
+            text-align: left;
+        }
+        
+        .form-group.full-width {
+            grid-column: 1 / -1;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+        
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 3px;
+            font-family: var(--font-body);
+            font-size: 1rem;
+        }
+        
+        .form-group textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--color-dark);
+            color: white;
+            padding: 4rem 0 2rem;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+        
+        .footer-logo {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+        
+        .footer-about p {
+            color: #ccc;
+            margin-bottom: 1.5rem;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 1rem;
+        }
+        
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            transition: var(--transition-normal);
+        }
+        
+        .social-links a:hover {
+            background-color: var(--color-primary);
+        }
+        
+        .footer-heading {
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+            color: white;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 0.8rem;
+        }
+        
+        .footer-links a {
+            color: #ccc;
+            transition: var(--transition-normal);
+        }
+        
+        .footer-links a:hover {
+            color: white;
+            padding-left: 5px;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .about-content,
+            .materials-content,
+            .workshop-content {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+            
+            .process-steps {
+                flex-wrap: wrap;
+                gap: 2rem;
+            }
+            
+            .process-steps::before {
+                display: none;
+            }
+            
+            .step {
+                flex: 0 0 calc(50% - 2rem);
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            
+            nav {
+                position: fixed;
+                top: 70px;
+                left: 0;
+                width: 100%;
+                background-color: white;
+                box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+                padding: 1rem;
+                transform: translateY(-100%);
+                opacity: 0;
+                visibility: hidden;
+                transition: var(--transition-normal);
+            }
+            
+            nav.active {
+                transform: translateY(0);
+                opacity: 1;
+                visibility: visible;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            .mobile-toggle {
+                display: block;
+            }
+            
+            .contact-form {
+                grid-template-columns: 1fr;
+            }
+            
+            .step {
+                flex: 0 0 100%;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .hero {
+                padding: 7rem 0 4rem;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .category-cards,
+            .featured-products {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <i class="fas fa-chair"></i>
+                Artisan Craft
+            </a>
+            
+            <button class="mobile-toggle" id="mobileToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">Our Story</a></li>
+                    <li><a href="#process">Craft Process</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Handcrafted Chairs & Tables Made to Last</h1>
+            <p>Each piece is meticulously crafted by our skilled artisans using sustainably sourced wood and traditional techniques that have been perfected over generations.</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn">View Collection</a>
+                <a href="#process" class="btn btn-outline">Our Craft</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Workshop Story</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2158&q=80" alt="Artisan workshop">
+                </div>
+                <div class="about-text">
+                    <h3>Three Generations of Craftsmanship</h3>
+                    <p>Founded in 1975 by master carpenter Elijah Wood, our workshop has been creating heirloom-quality furniture for nearly five decades. What began as a one-man operation has grown into a family business that now includes Elijah's children and grandchildren, all dedicated to preserving traditional woodworking techniques.</p>
+                    <p>We believe furniture should tell a story — of the materials, the hands that shaped it, and the home it becomes part of. That's why we use only the finest locally-sourced hardwoods and hand-select each piece of wood for its unique grain and character.</p>
+                    <div class="quote">
+                        "Good furniture is not just built; it's grown — from the forest to the home, with care at every step."
+                    </div>
+                    <p>Today, our workshop continues to blend time-honored techniques with contemporary design, creating pieces that are both functional and beautiful, meant to be cherished for generations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Craft Process -->
+    <section class="craft-process" id="process">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Craft Process</h2>
+            </div>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-tree"></i>
+                    </div>
+                    <h4>Wood Selection</h4>
+                    <p>We hand-select sustainable hardwoods like oak, walnut, and maple for their strength, grain, and character.</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-ruler-combined"></i>
+                    </div>
+                    <h4>Design & Measurements</h4>
+                    <p>Each piece begins with detailed plans and precise measurements tailored to your space and needs.</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-hammer"></i>
+                    </div>
+                    <h4>Handcrafting</h4>
+                    <p>Our artisans use traditional joinery techniques to shape and assemble each piece with precision.</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-paint-roller"></i>
+                    </div>
+                    <h4>Finishing & Protection</h4>
+                    <p>We apply natural oils and waxes that protect the wood while enhancing its natural beauty.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Categories -->
+    <section class="categories" id="products">
+        <div class="container">
+            <div class="section-title">
+                <h2>Product Categories</h2>
+            </div>
+            <div class="category-cards">
+                <div class="category-card">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Chairs" class="category-image">
+                    <div class="category-overlay">
+                        <h3>Chairs</h3>
+                        <p>Dining chairs, armchairs, and accent pieces</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2067&q=80" alt="Tables" class="category-image">
+                    <div class="category-overlay">
+                        <h3>Tables</h3>
+                        <p>Dining tables, coffee tables, and side tables</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2071&q=80" alt="Custom Furniture" class="category-image">
+                    <div class="category-overlay">
+                        <h3>Custom Furniture</h3>
+                        <p>Bespoke pieces made to your specifications</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured">
+        <div class="container">
+            <div class="section-title">
+                <h2>Featured Products</h2>
+            </div>
+            <div class="featured-products">
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1549497538-303791108f95?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2061&q=80" alt="Walnut Dining Table" class="product-image">
+                    <div class="product-info">
+                        <h3 class="product-name">Walnut Dining Table</h3>
+                        <div class="product-meta">
+                            <span>Solid American Walnut</span>
+                            <span>72" × 40" × 30"</span>
+                        </div>
+                        <p class="product-price">$2,850</p>
+                        <div class="custom-badge">Made to Order</div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2158&q=80" alt="Oak Armchair" class="product-image">
+                    <div class="product-info">
+                        <h3 class="product-name">Oak Armchair</h3>
+                        <div class="product-meta">
+                            <span>Solid White Oak</span>
+                            <span>24" × 28" × 36"</span>
+                        </div>
+                        <p class="product-price">$895</p>
+                        <div class="custom-badge">Customizable</div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Live Edge Coffee Table" class="product-image">
+                    <div class="product-info">
+                        <h3 class="product-name">Live Edge Coffee Table</h3>
+                        <div class="product-meta">
+                            <span>Black Walnut Slab</span>
+                            <span>48" × 24" × 18"</span>
+                        </div>
+                        <p class="product-price">$1,950</p>
+                        <div class="custom-badge">Made to Order</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-title">
+                <h2>Craftsmanship Gallery</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80" alt="Wood texture">
+                    <div class="gallery-overlay">
+                        <p>Natural wood grain</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Workshop">
+                    <div class="gallery-overlay">
+                        <p>Our workshop</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1567016520499-6b1d0ca4a16d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Furniture in home">
+                    <div class="gallery-overlay">
+                        <p>In a client's home</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2031&q=80" alt="Wood joints">
+                    <div class="gallery-overlay">
+                        <p>Traditional joinery</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Custom Orders -->
+    <section class="custom">
+        <div class="container">
+            <div class="section-title">
+                <h2>Custom Orders</h2>
+            </div>
+            <div class="custom-content">
+                <h3>Made to Measure</h3>
+                <p>Every piece of furniture we create can be customized to fit your space, style, and needs. Work directly with our craftsmen to create a unique piece that will become a family heirloom.</p>
+                
+                <div class="custom-features">
+                    <div class="custom-feature">
+                        <i class="fas fa-ruler"></i>
+                        <h4>Dimensions</h4>
+                        <p>Custom sizes to perfectly fit your space</p>
+                    </div>
+                    <div class="custom-feature">
+                        <i class="fas fa-tree"></i>
+                        <h4>Wood Type</h4>
+                        <p>Choose from oak, walnut, maple, cherry, and more</p>
+                    </div>
+                    <div class="custom-feature">
+                        <i class="fas fa-palette"></i>
+                        <h4>Finish</h4>
+                        <p>Natural oil, wax, stain, or painted finishes</p>
+                    </div>
+                    <div class="custom-feature">
+                        <i class="fas fa-edit"></i>
+                        <h4>Design Details</h4>
+                        <p>Custom legs, joinery, and decorative elements</p>
+                    </div>
+                </div>
+                
+                <a href="#contact" class="btn">Request a Custom Piece</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Materials & Sustainability -->
+    <section class="materials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Materials & Sustainability</h2>
+            </div>
+            <div class="materials-content">
+                <div>
+                    <h3>Responsible Craftsmanship</h3>
+                    <p>We believe beautiful furniture should respect both people and the planet. That's why we're committed to sustainable practices at every step of our process.</p>
+                    <p>All our wood comes from responsibly managed forests in North America, and we prioritize local suppliers to reduce our carbon footprint. We use natural, low-VOC finishes that protect both your family's health and the environment.</p>
+                    <p>Our workshop is powered by renewable energy, and we repurpose all wood scraps for smaller projects or donate them to local schools and community woodworking programs.</p>
+                </div>
+                <div class="materials-list">
+                    <div class="material-item">
+                        <i class="fas fa-leaf"></i>
+                        <h4>Sustainably Sourced</h4>
+                        <p>FSC-certified hardwoods from managed forests</p>
+                    </div>
+                    <div class="material-item">
+                        <i class="fas fa-tint"></i>
+                        <h4>Natural Finishes</h4>
+                        <p>Eco-friendly oils and waxes, no toxic chemicals</p>
+                    </div>
+                    <div class="material-item">
+                        <i class="fas fa-recycle"></i>
+                        <h4>Zero Waste</h4>
+                        <p>We repurpose or recycle all wood scraps</p>
+                    </div>
+                    <div class="material-item">
+                        <i class="fas fa-sun"></i>
+                        <h4>Renewable Energy</h4>
+                        <p>Our workshop is powered by solar energy</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Client Testimonials</h2>
+            </div>
+            <div class="testimonial-slider">
+                <div class="testimonial">
+                    <div class="testimonial-text">
+                        "Our dining table is not just a piece of furniture; it's the heart of our home. The craftsmanship is exceptional, and it shows in every detail. We'll cherish it for generations."
+                    </div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="client-info">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80" alt="Client" class="client-avatar">
+                        <div>
+                            <h4>Michael & Sarah Johnson</h4>
+                            <p>Custom Walnut Dining Table</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workshop Location -->
+    <section class="workshop">
+        <div class="container">
+            <div class="section-title">
+                <h2>Visit Our Workshop</h2>
+            </div>
+            <div class="workshop-content">
+                <div class="workshop-info">
+                    <h3>Experience Craftsmanship Firsthand</h3>
+                    <p>We welcome visitors to our workshop by appointment. See our artisans at work, touch and feel the materials, and discuss your custom furniture project in person.</p>
+                    
+                    <div class="workshop-details">
+                        <div class="detail-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Address</h4>
+                                <p>123 Craftsman Lane, Woodville, CA 95492</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Visiting Hours</h4>
+                                <p>Monday - Friday: 9am - 5pm<br>Saturday: 10am - 3pm (by appointment)</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Contact</h4>
+                                <p>(555) 123-4567<br>visit@artisancraft.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <p>Please call ahead to schedule your visit, as our craftsmen may be away from the workshop on client installations.</p>
+                </div>
+                <div class="workshop-image">
+                    <img src="https://images.unsplash.com/photo-1602872029602-6fe7d0689e2f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Workshop interior" style="width:100%; border-radius:3px;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+            </div>
+            <div class="contact-content">
+                <h3>Start Your Project</h3>
+                <p>Ready to discuss your custom furniture project? Contact us for a consultation. We'll listen to your vision, provide guidance, and create a piece that perfectly fits your space and style.</p>
+                
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="project">Project Type</label>
+                        <select id="project" style="width:100%; padding:0.8rem; border:1px solid #ddd; border-radius:3px;">
+                            <option value="">Select a project type</option>
+                            <option value="dining-table">Dining Table</option>
+                            <option value="chairs">Chairs</option>
+                            <option value="coffee-table">Coffee Table</option>
+                            <option value="custom">Custom Project</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="message">Project Details</label>
+                        <textarea id="message" placeholder="Tell us about your project, including dimensions, wood preferences, and any design ideas you have..."></textarea>
+                    </div>
+                    <div class="form-group full-width" style="text-align:center;">
+                        <button type="submit" class="btn">Contact the Craftsman</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">Artisan Craft</div>
+                    <p>Creating heirloom-quality furniture with traditional techniques and sustainable materials since 1975.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">Our Story</a></li>
+                        <li><a href="#process">Craft Process</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Products</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Dining Tables</a></li>
+                        <li><a href="#">Chairs</a></li>
+                        <li><a href="#">Coffee Tables</a></li>
+                        <li><a href="#">Custom Furniture</a></li>
+                        <li><a href="#">All Products</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Contact Info</h4>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Craftsman Lane, Woodville, CA</li>
+                        <li><i class="fas fa-phone"></i> (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> hello@artisancraft.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 9am-5pm</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Artisan Craft Furniture. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile navigation toggle
+        const mobileToggle = document.getElementById('mobileToggle');
+        const mainNav = document.getElementById('mainNav');
+        
+        mobileToggle.addEventListener('click', () => {
+            mainNav.classList.toggle('active');
+            mobileToggle.innerHTML = mainNav.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                mainNav.classList.remove('active');
+                mobileToggle.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+        
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.padding = '0.5rem 0';
+                header.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.1)';
+            } else {
+                header.style.padding = '1rem 0';
+                header.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.05)';
+            }
+        });
+        
+        // Form submission
+        const contactForm = document.querySelector('.contact-form');
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Thank you for your inquiry! We will contact you within 1-2 business days.');
+            contactForm.reset();
+        });
+    </script>
+</body>
+</html>

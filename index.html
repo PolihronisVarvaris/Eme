@@ -3,29 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>3D Coverflow - One Page Portfolio</title>
-    <link href="templatemo-3d-coverflow.css" rel="stylesheet">
-<!--
+    <title>Emertziadis</title>
+    <link href="styles.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
 
-TemplateMo 595 3d coverflow
 
-https://templatemo.com/tm-595-3d-coverflow
-
--->
 </head>
 <body>
-    <!-- Header -->
     <header class="header" id="header">
         <a href="#home" class="logo-container">
             <div class="logo">
                 <img src="lgo.svg" alt="Logo" />
             </div>
-            <div class="logo-text">mertziadis</div>
+            <div class="logo-text">Emertziadis</div>
         </a>
         
         <nav class="main-menu" id="mainMenu">
             <a href="#home" class="menu-item active">Home</a>
             <a href="#about" class="menu-item">About</a>
+            <a href="#best-sellers" class="menu-item">Best Sellers</a>
+            <a href="#gallery" class="menu-item">Gallery</a>
+            <a href="#history" class="menu-item">History</a>
+            <a href="#crafting" class="menu-item">Crafting Process</a>
             <a href="#contact" class="menu-item">Contact</a>
         </nav>
         
@@ -106,79 +106,395 @@ https://templatemo.com/tm-595-3d-coverflow
 
     <!-- About Section -->
     <section id="about" class="section">
-        <div class="about-content">
-            <div class="about-header">
-                <h2>Discover 3D Coverflow</h2>
-                <p>A revolutionary way to showcase your visual content with stunning 3D effects and seamless interactions</p>
+        <div class="about-container">
+            <div class="contact-header">
+                <h2>Our Philosophy</h2>
+                <p>Where tradition meets modern craftsmanship</p>
             </div>
             
-            <div class="about-main">
-                <div class="about-visual">
-                    <div class="showcase-display">
-                        <div class="showcase-main">
-                            <div class="corner-decoration top-left"></div>
-                            <div class="corner-decoration bottom-right"></div>
-                            
-                            <div class="showcase-logo">
-                                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                                    <rect x="10" y="25" width="15" height="50" fill="white" transform="rotate(-15 17.5 50)" opacity="0.9" />
-                                    <rect x="35" y="15" width="15" height="70" fill="white" />
-                                    <rect x="60" y="25" width="15" height="50" fill="white" transform="rotate(15 67.5 50)" opacity="0.9" />
-                                    <circle cx="50" cy="50" r="45" fill="none" stroke="white" stroke-width="2" opacity="0.3" />
-                                </svg>
+            <div class="about-content">
+                <div class="about-hero">
+                    <div class="about-hero-image">
+                        <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=1200&h=800&fit=crop&crop=center" alt="Emertziadis Workshop" loading="lazy">
+                        <div class="hero-overlay">
+                            <span>Since 1949</span>
+                        </div>
+                    </div>
+                    <div class="about-hero-text">
+                        <h3>Three Generations of Excellence</h3>
+                        <p>Founded in 1949 by master craftsman Dimitris Emertziadis, our family-owned workshop has been dedicated to creating heirloom-quality furniture that stands the test of time. What began as a small workshop in the heart of Greece has evolved into an internationally recognized brand, while maintaining our commitment to traditional craftsmanship.</p>
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <span class="stat-number">70+</span>
+                                <span class="stat-label">Years of Excellence</span>
                             </div>
-                            
-                            <h3 class="showcase-title">3D Coverflow</h3>
-                            <p class="showcase-subtitle">Transform your image galleries into immersive 3D experiences</p>
-                            
-                            <div class="showcase-badges">
-                                <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer" class="badge">HTML5</a>
-                                <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener noreferrer" class="badge">CSS3</a>
-                                <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer" class="badge">JavaScript</a>
-                                <a href="https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design" target="_blank" rel="noopener noreferrer" class="badge">Responsive</a>
+                            <div class="stat-item">
+                                <span class="stat-number">3</span>
+                                <span class="stat-label">Generations</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">5000+</span>
+                                <span class="stat-label">Pieces Created</span>
                             </div>
                         </div>
                     </div>
                 </div>
                 
-                <div class="about-info">
-                    <h3>Elevate Your Gallery Experience</h3>
-                    <p>3D Coverflow is brought to you by TemplateMo. Transform the way you present images with our cutting-edge 3D coverflow technology. Create immersive, interactive galleries that captivate your audience and leave a lasting impression.</p>
-                    <p>Whether you're showcasing portfolio pieces, product images, or creating an interactive story, our 3D coverflow brings your content to life with fluid animations and intuitive controls.</p>
-                    
-                    <ul class="feature-list">
-                        <li>Smooth 3D transitions with hardware acceleration</li>
-                        <li>Touch-enabled navigation for mobile devices</li>
-                        <li>Customizable autoplay and timing controls</li>
-                        <li>Keyboard navigation support</li>
-                        <li>Reflection effects for added depth</li>
-                    </ul>
-                    
-                    <a href="#contact" class="cta-button">
-                        Start Your Project
-                        <svg viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M5 12h14m-7-7l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none"/>
-                        </svg>
-                    </a>
+                <div class="craftsmanship-showcase">
+                    <div class="showcase-image">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&h=600&fit=crop&crop=center" alt="Craftsmanship Detail" loading="lazy">
+                        <div class="showcase-overlay">
+                            <p>"Every joint tells a story, every finish whispers tradition."</p>
+                        </div>
+                    </div>
+                    <div class="showcase-content">
+                        <h3>The Emertziadis Difference</h3>
+                        <p>What sets us apart isn't just our 70-year legacy, but our unwavering commitment to quality. We don't just make furniture - we create future heirlooms.</p>
+                        <ul class="difference-list">
+                            <li>
+                                <span class="check-icon">✓</span>
+                                <span>100% handcrafted - no mass production</span>
+                            </li>
+                            <li>
+                                <span class="check-icon">✓</span>
+                                <span>5-year structural guarantee on all pieces</span>
+                            </li>
+                            <li>
+                                <span class="check-icon">✓</span>
+                                <span>Direct relationships with sustainable wood suppliers</span>
+                            </li>
+                            <li>
+                                <span class="check-icon">✓</span>
+                                <span>Lifetime refinishing and restoration service</span>
+                            </li>
+                            <li>
+                                <span class="check-icon">✓</span>
+                                <span>Carbon-neutral workshop operations</span>
+                            </li>
+                        </ul>
+                    </div>
                 </div>
+
+            </div>
+        </div>
+    </section>
+ <br>
+ <br>
+    <!-- Best Sellers Section -->
+    <section id="best-sellers" class="section">
+        <div class="shoe-section">
+            <div class="contact-header">
+                <h2>Best Sellers</h2>
+                <p>Explore our premium collection of designer products</p>
             </div>
             
-            <div class="stats-section">
-                <div class="stat-item">
-                    <div class="stat-number">60fps</div>
-                    <div class="stat-label">Smooth Performance</div>
+            <div class="shoe-container">
+                <div class="shoe-box shoe-green">
+                    <h2 class="shoe-name">chair</h2>
+                    <a href="https://codepen.io/krautgti" class="shoe-buy">Buy Now</a>
+                    <div class="shoe-circle"></div>
+                    <img class="shoe-product" src="images/chair/1.png" alt="Nike Air Max Green">
                 </div>
-                <div class="stat-item">
-                    <div class="stat-number">100%</div>
-                    <div class="stat-label">Responsive Design</div>
+                <div class="shoe-box shoe-blue">
+                    <h2 class="shoe-name">chair</h2>
+                    <a href="https://codepen.io/krautgti" class="shoe-buy">Buy Now</a>
+                    <div class="shoe-circle"></div>
+                    <img class="shoe-product" src="images/chair/2.png" alt="Nike Air Max Blue">
                 </div>
-                <div class="stat-item">
-                    <div class="stat-number">3D</div>
-                    <div class="stat-label">Visual Effects</div>
+                <div class="shoe-box shoe-red">
+                    <h2 class="shoe-name">chair</h2>
+                    <a href="https://codepen.io/krautgti" class="shoe-buy">Buy Now</a>
+                    <div class="shoe-circle"></div>
+                    <img class="shoe-product" src="images/chair/3.png" alt="Nike Air Max Red">
                 </div>
-                <div class="stat-item">
-                    <div class="stat-number">∞</div>
-                    <div class="stat-label">Customization</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section">
+        <div class="gallery-container">
+            <div class="contact-header">
+                <h2>Photo Gallery</h2>
+                <p>Explore our collection of stunning images organized by categories</p>
+            </div>
+
+            <!-- Category Picker -->
+            <div class="category-picker" id="categoryPicker">
+                <button class="category-btn active" data-category="all">All</button>
+                <button class="category-btn" data-category="nature">Nature</button>
+                <button class="category-btn" data-category="urban">Urban</button>
+                <button class="category-btn" data-category="abstract">Abstract</button>
+                <button class="category-btn" data-category="portrait">Portrait</button>
+                <button class="category-btn" data-category="architecture">Architecture</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Gallery items will be populated by JavaScript -->
+            </div>
+
+            <!-- Lightbox Modal -->
+            <div class="lightbox" id="lightbox">
+                <div class="lightbox-content">
+                    <button class="lightbox-close" id="lightboxClose">&times;</button>
+                    <button class="lightbox-nav prev" id="lightboxPrev">‹</button>
+                    <button class="lightbox-nav next" id="lightboxNext">›</button>
+                    <img id="lightboxImage" src="" alt="">
+                    <div class="lightbox-info">
+                        <h3 id="lightboxTitle"></h3>
+                        <p id="lightboxCategory"></p>
+                        <p id="lightboxDescription"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- History / Timeline Section -->
+    <section id="history" class="section">
+        <div class="timeline-container">
+            <div class="contact-header">
+                <h2>Our History</h2>
+                <p>A journey through our significant milestones and achievements</p>
+            </div>
+            
+            <div class="timeline" data-autoplay="5000" data-speed="700">
+                <!-- Timeline Dates Navigation -->
+                <div class="swiper-container timeline-dates">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide"><div>1949</div></div>
+                        <div class="swiper-slide"><div>1954</div></div>
+                        <div class="swiper-slide"><div>2005</div></div>
+                        <div class="swiper-slide"><div>2011</div></div>
+                        <div class="swiper-slide"><div>2018</div></div>
+                    </div>
+                </div>
+
+                <!-- Timeline Content -->
+                <div class="swiper-container timeline-contents">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="slide-content">
+                                <div class="slide-image">
+                                    <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=800&h=600&fit=crop" alt="Project image" />
+                                </div>
+                                <div class="upperme-swiper">
+                                    <span>
+                                        <h4>Foundation Year</h4>
+                                        <p>Emertziadis was founded with a vision to create exceptional furniture</p>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="swiper-slide">
+                            <div class="slide-content">
+                                <div class="slide-image">
+                                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&h=600&fit=crop" alt="First Showroom" />
+                                </div>
+                                <div class="upperme-swiper">
+                                    <span>
+                                        <h4>First Showroom</h4>
+                                        <p>Opened our first flagship showroom in the city center</p>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="swiper-slide">
+                            <div class="slide-content">
+                                <div class="slide-image">
+                                    <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=800&h=600&fit=crop" alt="International Expansion" />
+                                </div>
+                                <div class="upperme-swiper">
+                                    <span>
+                                        <h4>International Expansion</h4>
+                                        <p>Expanded operations to European markets with great success</p>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="swiper-slide">
+                            <div class="slide-content">
+                                <div class="slide-image">
+                                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&h=600&fit=crop" alt="Award Recognition" />
+                                </div>
+                                <div class="upperme-swiper">
+                                    <span>
+                                        <h4>Award Recognition</h4>
+                                        <p>Received international design award for innovation</p>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="swiper-slide">
+                            <div class="slide-content">
+                                <div class="slide-image">
+                                    <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=800&h=600&fit=crop" alt="Modern Renovation" />
+                                </div>
+                                <div class="upperme-swiper">
+                                    <span>
+                                        <h4>Modern Renovation</h4>
+                                        <p>Complete renovation of main factory with sustainable technology</p>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Navigation Arrows -->
+                    <div class="timeline-buttons-container">
+                        <div class="timeline-button-prev">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M15.41 16.59L10.83 12l4.58-4.59L14 6l-6 6 6 6 1.41-1.41z"/>
+                            </svg>
+                        </div>
+                        <div class="timeline-button-next">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <br>
+    <br>
+
+    <!-- Crafting Process Section -->
+    <section id="crafting" class="section">
+        <div class="timeline-process-container">
+            <div class="contact-header">
+                <h2>Our Crafting Process</h2>
+                <p>Every piece is meticulously handmade with attention to detail</p>
+            </div>
+            
+            <!-- Handmade Warning -->
+            <div class="handmade-warning">
+                <div class="warning-icon">!</div>
+                <p>Please note: As each piece is handmade, timelines may vary slightly depending on complexity, 
+                materials, and custom requests. This timeline represents our standard process. We'll provide a personalized timeline during the consultation phase.</p>
+            </div>
+            
+            <!-- Vertical Timeline -->
+            <div class="vertical-timeline">
+                <!-- Timeline Line -->
+                <div class="timeline-line"></div>
+                
+                <!-- Timeline Items -->
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="marker-circle"></div>
+                        <div class="week-label">Week 1</div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-card">
+                            <h3>Order Consultation & Design</h3>
+                            <p>We begin by understanding your specific requirements, preferences, and discussing design options. 
+                            This includes selecting wood types, finishes, and custom details.</p>
+                            <div class="process-detail">
+                                <span class="detail-icon">📋</span>
+                                <span>Detailed measurements taken</span>
+                            </div>
+                            <div class="process-detail">
+                                <span class="detail-icon">✏️</span>
+                                <span>Initial sketches created</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="marker-circle"></div>
+                        <div class="week-label">Week 2</div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-card">
+                            <h3>Material Selection & Preparation</h3>
+                            <p>Carefully selecting premium wood and materials that match your specifications. 
+                            Wood is properly seasoned and prepared for craftsmanship.</p>
+                            <div class="process-detail">
+                                <span class="detail-icon">🌳</span>
+                                <span>Wood selection from sustainable sources</span>
+                            </div>
+                            <div class="process-detail">
+                                <span class="detail-icon">🔨</span>
+                                <span>Material cutting and initial shaping</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="marker-circle"></div>
+                        <div class="week-label">Week 3</div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-card">
+                            <h3>Handcrafting & Assembly</h3>
+                            <p>Our master craftsmen begin the detailed work of shaping, joining, and assembling your piece 
+                            using traditional techniques combined with modern precision.</p>
+                            <div class="process-detail">
+                                <span class="detail-icon">👨‍🔧</span>
+                                <span>Traditional joinery techniques</span>
+                            </div>
+                            <div class="process-detail">
+                                <span class="detail-icon">🔧</span>
+                                <span>Precision assembly</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="marker-circle"></div>
+                        <div class="week-label">Week 4</div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-card">
+                            <h3>Finishing & Detailing</h3>
+                            <p>Applying multiple layers of finish through sanding, staining, and sealing processes 
+                            to enhance the natural beauty and ensure durability.</p>
+                            <div class="process-detail">
+                                <span class="detail-icon">🎨</span>
+                                <span>Hand-applied finishes</span>
+                            </div>
+                            <div class="process-detail">
+                                <span class="detail-icon">✨</span>
+                                <span>Quality inspection & detailing</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="marker-circle"></div>
+                        <div class="week-label">Week 5</div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-card">
+                            <h3>Final Inspection & Delivery</h3>
+                            <p>Each piece undergoes rigorous quality checks before being carefully packaged 
+                            and prepared for delivery to ensure it arrives in perfect condition.</p>
+                            <div class="process-detail">
+                                <span class="detail-icon">✅</span>
+                                <span>Final quality assurance</span>
+                            </div>
+                            <div class="process-detail">
+                                <span class="detail-icon">📦</span>
+                                <span>Professional packaging</span>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -316,15 +632,124 @@ https://templatemo.com/tm-595-3d-coverflow
 
     <!-- Footer -->
     <footer class="footer">
+        <br>
         <div class="footer-content">
-            <div class="footer-copyright">
-            © 2025 Emertziadis Company. All rights reserved.  
-            | This website and its content are licensed for personal and commercial use under a basic website license.  
-            | Designed and developed by Emertziadis Company.            </div>
-            <!-- <div class="footer-links">
-                <a href="#privacy" onclick="event.preventDefault(); alert('Privacy Policy page would go here');">Privacy Policy</a>
-                <a href="#terms" onclick="event.preventDefault(); alert('Terms of Service page would go here');">Terms of Service</a>
-            </div> -->
+            <!-- Main Footer Sections -->
+            <div class="footer-main">
+                <!-- Brand Section -->
+                <div class="footer-brand">
+                    <div class="footer-logo-container">
+                        <div class="logo">
+                            <img src="lgo.svg" alt="Emertziadis Logo" />
+                        </div>
+                        <div class="footer-logo-text">Emertziadis</div>
+                    </div>
+                    <p class="footer-description">
+                        Crafting heirloom-quality furniture since 1949. Where tradition meets modern craftsmanship, 
+                        creating pieces that tell stories for generations.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-btn" title="Instagram">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zM5.838 12a6.162 6.162 0 1112.324 0 6.162 6.162 0 01-12.324 0zM12 16a4 4 0 110-8 4 4 0 010 8zm4.965-10.405a1.44 1.44 0 112.881.001 1.44 1.44 0 01-2.881-.001z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-btn" title="Facebook">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-btn" title="Pinterest">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M12 0C5.373 0 0 5.373 0 12c0 5.302 3.438 9.8 8.205 11.387-.12-1.002-.232-2.535.045-3.633.257-1.087 1.66-6.915 1.66-6.915s-.422-.854-.422-2.115c0-1.98 1.147-3.458 2.578-3.458 1.215 0 1.802.913 1.802 2.007 0 1.222-.776 3.05-1.176 4.745-.335 1.414.7 2.567 2.086 2.567 2.502 0 4.425-2.638 4.425-6.44 0-3.368-2.42-5.722-5.877-5.722-4.003 0-6.354 3.004-6.354 6.11 0 1.213.466 2.513 1.048 3.22.115.14.132.262.096.403-.103.427-.334 1.346-.38 1.533-.06.248-.194.3-.448.182-1.675-.78-2.722-3.223-2.722-5.188 0-4.226 3.072-8.108 8.86-8.108 4.65 0 8.263 3.305 8.263 7.72 0 4.62-2.916 8.337-6.964 8.337-1.36 0-2.64-.706-3.077-1.54 0 0-.686 2.618-.854 3.263-.311 1.189-1.152 2.678-1.716 3.587 1.293.4 2.663.618 4.083.618 6.627 0 12-5.373 12-12S18.627 0 12 0z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-btn" title="YouTube">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-links-section">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#best-sellers">Best Sellers</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#history">Our History</a></li>
+                        <li><a href="#crafting">Crafting Process</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Collections -->
+                <div class="footer-links-section">
+                    <h4 class="footer-heading">Collections</h4>
+                    <ul class="footer-links">
+                        <li><a href="#best-sellers">Sneak peaks</a></li>
+                        <li><a href="#best-sellers">Gallery</a></li>
+                        <li><a href="#best-sellers">Best Sellers</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-contact">
+                    <h4 class="footer-heading">Contact Info</h4>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <p>123 Craftsmanship Lane<br>Artisan District<br>Athens 10434, Greece</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <p>hello@emertziadis.com<br>orders@emertziadis.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <p>+30 210 123 4567<br>Mon-Fri: 9:00-18:00 EET</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Copyright & Bottom Bar -->
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    © 2025 Emertziadis Furniture Company. All rights reserved.
+                    <span class="separator">|</span>
+                    Handcrafted with passion in Greece since 1949.
+                </div>
+                <div class="footer-legal">
+                    <a href="#privacy" class="legal-link">Privacy Policy</a>
+                    <span class="separator">•</span>
+                    <a href="#terms" class="legal-link">Terms of Service</a>
+                    <span class="separator">•</span>
+                    <a href="#shipping" class="legal-link">Shipping & Returns</a>
+                    <span class="separator">•</span>
+                    <a href="#warranty" class="legal-link">Warranty</a>
+                </div>
+            </div>
         </div>
     </footer>
 
@@ -333,7 +758,109 @@ https://templatemo.com/tm-595-3d-coverflow
         <span>↑</span>
     </div>
 
-<script src="templatemo-3d-coverflow-scripts.js"></script>
+<script src="scripts.js">
+
+</script>
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+        const timelineEl = document.querySelector(".timeline");
+        if (!timelineEl) return;
+
+        const autoplayDelay = parseInt(timelineEl.dataset.autoplay) || 5000;
+        const speed = parseInt(timelineEl.dataset.speed) || 700;
+
+        /* ==========================
+        Dates Swiper (Top)
+        ========================== */
+        const datesSwiper = new Swiper(".timeline-dates", {
+            slidesPerView: "auto",
+            centeredSlides: true,
+            spaceBetween: 20,
+            slideToClickedSlide: true,
+            speed: speed,
+            watchSlidesProgress: true,
+        });
+
+        /* ==========================
+        Content Swiper (Main)
+        ========================== */
+        const contentSwiper = new Swiper(".timeline-contents", {
+            slidesPerView: 1,
+            speed: speed,
+            effect: "slide",
+            autoplay: {
+                delay: autoplayDelay,
+                disableOnInteraction: false,
+            },
+            navigation: {
+                nextEl: ".timeline-button-next",
+                prevEl: ".timeline-button-prev",
+            },
+            on: {
+                slideChange: function () {
+                    datesSwiper.slideTo(this.activeIndex);
+                }
+            }
+        });
+
+        /* ==========================
+        Sync Swipers
+        ========================== */
+        datesSwiper.on("slideChange", function () {
+            contentSwiper.slideTo(this.activeIndex);
+        });
+
+        /* ==========================
+        Pause autoplay on hover
+        ========================== */
+        const timelineContainer = document.querySelector(".timeline-contents");
+
+        timelineContainer.addEventListener("mouseenter", () => {
+            contentSwiper.autoplay.stop();
+        });
+
+        timelineContainer.addEventListener("mouseleave", () => {
+            contentSwiper.autoplay.start();
+        });
+
+    });
+</script>
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+
+        const sections = document.querySelectorAll(".section");
+
+        const observer = new IntersectionObserver(
+            (entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("in-view");
+                        observer.unobserve(entry.target); // animate once
+                    }
+                });
+            },
+            {
+                threshold: 0.15,        // 15% visible
+                rootMargin: "0px 0px -80px 0px"
+            }
+        );
+
+        sections.forEach(section => observer.observe(section));
+
+    });
+</script>
+<script>
+  // Always start at top on refresh / page load
+  window.onbeforeunload = function () {
+    window.scrollTo(0, 0);
+  };
+
+  window.onload = function () {
+    window.scrollTo(0, 0);
+  };
+</script>
+
 
 </body>
 </html>
